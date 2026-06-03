@@ -1,0 +1,2 @@
+# FinPlan
+Aplikasi pengatur keuangan
